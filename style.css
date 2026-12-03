@@ -1,0 +1,341 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f1e9;
+    color: #263d35;
+    line-height: 1.8;
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 540px;
+    background:
+        linear-gradient(rgba(20,35,29,.35), rgba(20,35,29,.45)),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 90px;
+    letter-spacing: 15px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.hero-content .sottotitolo {
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+/* MENU */
+
+nav {
+    background: #e2e8df;
+    padding: 18px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+nav a {
+    display: inline-block;
+    color: #263d35;
+    text-decoration: none;
+    margin: 0 14px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #a47c52;
+}
+
+/* BOTTONI */
+
+.bottone,
+.bottone-card {
+    display: inline-block;
+    background: #263d35;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.hero .bottone {
+    background: #e2e8df;
+    color: #263d35;
+}
+
+.bottone:hover,
+.bottone-card:hover {
+    background: #a47c52;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* TITOLI */
+
+h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.etichetta {
+    color: #9a805e;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* INTRODUZIONE */
+
+.introduzione {
+    max-width: 900px;
+    margin: auto;
+    padding: 85px 25px;
+    text-align: center;
+}
+
+.introduzione p:last-child {
+    font-size: 17px;
+}
+
+/* SEZIONI */
+
+.stagioni,
+.esperienze {
+    background: #e6ebe2;
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.griglia {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1150px;
+    margin: 40px auto 0;
+}
+
+/* CARD */
+
+.card {
+    background: #fffefa;
+    border-radius: 9px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 18px rgba(0,0,0,.08);
+    transition: transform .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 28px;
+}
+
+.card-content p {
+    margin-bottom: 12px;
+}
+
+.card-content .categoria {
+    color: #9a805e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* APPROFONDIMENTI */
+
+.approfondimenti {
+    padding: 70px 7%;
+}
+
+.dettaglio {
+    max-width: 1100px;
+    margin: 45px auto;
+    background: #fffefa;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    padding: 30px;
+    border-radius: 9px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.07);
+    scroll-margin-top: 90px;
+}
+
+.dettaglio img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.dettaglio p {
+    margin-bottom: 15px;
+}
+
+.dettaglio h3 {
+    color: #54705c;
+    font-size: 19px;
+}
+
+.dettaglio ul {
+    padding-left: 22px;
+}
+
+/* ESPERIENZE */
+
+.testo-intro {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 17px;
+}
+
+.esperienze .card-content {
+    min-height: 210px;
+}
+
+/* GASTRONOMIA */
+
+.gastronomia {
+    text-align: center;
+    padding: 85px 7%;
+    background: #f5f1e9;
+}
+
+/* FOOTER */
+
+footer {
+    background: #263d35;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h2 {
+    color: white;
+}
+
+footer a {
+    display: inline-block;
+    color: #263d35;
+    background: #e2e8df;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin: 20px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 12px;
+    opacity: .7;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .dettaglio {
+        grid-template-columns: 1fr;
+    }
+
+    .dettaglio img {
+        height: 300px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+}
+
+/* TELEFONI */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 420px;
+        padding: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+        letter-spacing: 10px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .griglia {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        font-size: 11px;
+        margin: 5px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .dettaglio {
+        padding: 18px;
+    }
+
+    .dettaglio img {
+        height: 230px;
+    }
+
+    .card img {
+        height: 230px;
+    }
+}
